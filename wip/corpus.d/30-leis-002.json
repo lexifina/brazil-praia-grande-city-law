@@ -1,0 +1,129 @@
+{
+ "country": {
+  "code": "BR-SP-PRAIA-GRANDE",
+  "name": "Praia Grande",
+  "slug": "brazil-praia-grande-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Praia Grande (SAPL)",
+   "email": "sapl@praiagrande.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Praia Grande, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.praiagrande.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Praia Grande, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Praia Grande, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.praiagrande.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "2 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2019-01974": {
+   "label": "Lei nº 1.974, de 12 de dezembro de 2019",
+   "title": "Revoga o § único e alíneas do artigo 4º da Lei nº 561 de 16 de setembro de 1986.",
+   "kind": "law",
+   "enacted": "2019-12-12",
+   "published": "2019-12-12",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/26",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-01973": {
+   "label": "Lei nº 1.973, de 12 de dezembro de 2019",
+   "title": "Dá Nova Redação ao Parágrafo Único do Art. 1º da Lei nº 1918 de 18 de Dezembro de 2018.",
+   "kind": "law",
+   "enacted": "2019-12-12",
+   "published": "2019-12-12",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/28",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2019-01974",
+   "short": "Lei 1974/2019",
+   "title": "Lei nº 1.974, de 12 de dezembro de 2019",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/26",
+   "first_law": "lei-2019-01974",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-12",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/2019/26/lei_1974.pdf",
+     "sha256": "da4539ed64c91b7bbfab5b492273d60a3e6e75bd1fc4b4ab6de3b41a11f96eb5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1974 De 12 de Dezembro de 2019 Revoga o § único e alíneas do artigo 4º da Lei nº 561 de 16 de setembro de 1986 O Prefeito do Município da Estância Balneária de Praia Grande, no uso das atribuições que lhe são conferidas por Lei, Faz saber que a Câmara Municipal, em sua Décima Quarta Sessão Extraordinária, da Terceira Sessão Legislativa da Décima Segunda Legislatura, aprovou e ele promulga a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Artigo 1º - Revoga- se todos os termos do § único e alíneas do artigo 4º da Lei nº 561 de 16 de setembro de 1986.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio São Francisco de Assis, Prefeitura da Estância Balneária de Praia Grande, aos 12 de dezembro de 2019, ano quadragésimo terceiro da Emancipação.\nALBERTO PEREIRA MOURÃO PREFEITO Maura Lígia Costa Russo Secretaria Municipal de Governo Registrado e publicado na Secretaria de Administração, aos 12 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.974, de 12 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-01973",
+   "short": "Lei 1973/2019",
+   "title": "Lei nº 1.973, de 12 de dezembro de 2019",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/28",
+   "first_law": "lei-2019-01973",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-12",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/2019/28/lei_1973.pdf",
+     "sha256": "ae69ed6ed030e92651b5980a04342416485501f4151da07b5db919d88dc9efca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1973 De 12 de Dezembro de 2019 Dá Nova Redação ao Parágrafo Único do Art. 1º da Lei nº 1918 de 18 de Dezembro de 2018.\nO Prefeito do Município da Estância Balneária de Praia Grande, no uso das atribuições que lhe são conferidas por Lei, Faz saber que a Câmara Municipal de Praia Grande, em sua Décima Quarta Sessão Extraordinária, da Terceira Sessão Legislativa da Décima Segunda Legislatura, realizada em 10 de dezembro de 2019, aprovou e eu promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. O Parágrafo Único da Lei nª 1918 de 18 de dezembro de 2018, passa a vigorar com a seguinte redação:\nArt. 1º...\nParágrafo único. As áreas descritas neste artigo estão assinaladas nos croquis identificados como Anexo I, II, III e IV, partes integrantes desta Lei, e assim se descrevem: (NR) ÁREA DE PROPRIEDADE MUNICIPAL:\nÁrea \"A\" - objeto Matrícula nº 210.819 do CRI de Praia Grande; Inicia-se no ponto A, distante 64,22 metros do cruzamento da Avenida Presidente Castelo Branco com a Rua 1º de Janeiro; deste ponto segue 3,68 metros em curva confrontando com o remanescente da Rua 13 até encontrar o ponto B; deste ponto segue 34,55 metros em reta confrontando com o remanescente da Rua 13 até encontrar o ponto C; deste ponto deflete a direita e segue 107,90 metros em reta confrontando com a área objeto da Matrícula nº 55.604 do CRI de Praia Grande até encontrar o ponto D; deste ponto deflete à direita e segue 19,08 metros em reta confrontando com o remanescente da Rua 13 até encontrar o ponto E; deste ponto deflete à direita e segue 5,12 metros em curva confrontando com a área objeto da Matrícula nº 55.605 do CRI de Praia Grande até encontrar o ponto F; deste ponto deflete a esquerda e segue 133,46 metros em reta confrontando com a área objeto da Matrícula nº 55.605 do CRI de Praia Grande até encontrar o ponto G; deste ponto deflete a esquerda e segue 18,77 metros em curva confrontando com a área objeto da Matrícula nº 55.605 do CRI de Praia Grande até encontrar o ponto H; deste ponto deflete à direita e segue 9,23 metros em reta confrontando com a Avenida 1º de Janeiro, até encontrar o ponto A início desta descrição, encerrando uma área de 1.772,49 m². (NR) Área \"B\" - objeto da Matrícula nº 210.820 do CRI de Praia Grande; Inicia-se no ponto I, distante 110,31 metros do cruzamento da Avenida Presidente Castelo Branco com a Rua 1º de Janeiro;\ndeste ponto deflete a direita e segue 9,50 metros em curva confrontando com a área objeto da Matrícula nº 55.605 do CRI de Praia Grande até encontrar o ponto J; deste ponto segue 146,47 metros em reta confrontando com a área objeto da Matrícula nº 55.605 do CRI de Praia Grande até encontrar o ponto K; deste ponto deflete a direita e segue 19,08 metros em reta confrontando com remanescente da Rua 15 até encontrar o ponto L; deste ponto deflete à direita e segue 5,12 metros em curva confrontando com a área objeto da Matrícula nº 55.606 do CRI de Praia Grande até encontrar o ponto M; deste ponto deflete à esquerda e segue 133,46 metros em reta confrontando com a área objeto da Matrícula nº 55.606 do CRI de Praia Grande até encontrar o ponto N; deste ponto deflete a esquerda e segue 18,77 metros em curva confrontando com a área objeto da Matrícula nº 55.606 do CRI de Praia Grande até encontrar com o ponto O; deste ponto deflete a direita e segue 36,77 metros em reta confrontando com a Avenida 1º de Janeiro até encontrar o ponto I início desta descrição, encerrando uma área de 2.188,58 m². (NR) Área \"C\"- objeto da Matrícula nº 210.821 do CRI de Praia Grande; Inicia-se no ponto P, distante 183,85 metros do cruzamento da Avenida Presidente Castelo Branco com a Rua 1º de Janeiro;\ndeste ponto deflete a direita e segue 9,50 metros em curva confrontando com a área objeto da Matrícula nº 55.606 do CRI de Praia Grande até encontrar o ponto Q; deste ponto segue 146,47 metros em reta confrontando com a área objeto da Matrícula nº 55.606 do CRI de Praia Grande até encontrar o ponto R; deste ponto deflete a direita e segue 19,08 metros em reta confrontando com remanescente da Rua 17 até encontrar o ponto S; deste ponto deflete à direita e segue 5,12 metros em curva confrontando com a área objeto da Matrícula nº 55.607 do CRI de Praia Grande até encontrar o ponto T; deste ponto deflete à esquerda e segue 133,46 metros em reta confrontando com a área objeto da Matrícula nº 55.607 do CRI de Praia Grande, até encontrar o ponto U; deste ponto deflete a esquerda e segue 18,77 metros em curva confrontando com a área objeto da Matrícula nº 55.607 do CRI de Praia Grande, até encontrar com o ponto V; deste ponto deflete a direita e segue 36,77 metros em reta confrontando com a Avenida 1º de Janeiro até encontrar o ponto P início desta descrição, encerrando uma área de 2.188,58 m². (NR) Área \"J\" - Parte da área objeto da Matrícula nº 51.865 do CRI de Praia Grande; Inicia-se no ponto 1, localizado no alinhamento da Área objeto da matrícula nº 55.607 do CRI de Praia Grande;\ndistante 5,20 metros do ponto de intersecção (PI) formado pela confluência da Avenida Presidente Kennedy com a Avenida 1º de Janeiro; deste ponto segue 206,30 metros em reta confrontando com as Ruas 13, 15, 17 e áreas objetos das Matrículas 55.605, 55.606 e 55.607 todas do CRI de Praia Grande, até encontrar o ponto 2; deste ponto deflete a esquerda e segue 10,46 metros em curva confrontando com o remanescente da Avenida 1º de Janeiro objeto da Matrícula nº 51.865 do CRI de Praia Grande até encontrar o ponto 3; deste ponto segue 194,91 metros em reta confrontando com o remanescente da Avenida 1º de Janeiro objeto da Matrícula nº 51.865 do CRI de Praia Grande, até encontrar o ponto 4; deste ponto deflete à esquerda e segue 9,44 metros em curva na confluência da Avenida 1º de Janeiro com a Avenida Presidente Kennedy, até encontrar o ponto 5; deste ponto segue 6,32 metros em reta confrontando com a Avenida Presidente Kennedy até encontrar o ponto 6; deste ponto deflete à esquerda e segue 9,50 metros em curva confrontando com a Área objeto da matrícula nº 55.607 do CRI de Praia Grande até encontrar o ponto 1, início desta descrição, encerrando uma área de 1.125,74 m².\n(AC) ÁREA DE PROPRIEDADE PARTICULAR: \"Partes das Áreas das Matrículas nºs. 55.607, 55.606, 55.605, 55.604 do CRI de Praia Grande, designadas como Áreas D, E, F, G, H e I, conforme a seguir: (NR) Área \"D\" - Parte da Área objeto da Matrícula nº 55.607 do CRI de Praia Grande; Inicia-se no ponto matrícula nº 55.603 do CRI de Praia Grande) deste ponto segue 53,28 metros em reta confrontando com a Avenida Álvaro dos Santos (denominada através do Decreto 4811/2010 - antigo boulevard 4º trecho objeto da matrícula nº 55.603 do CRI de Praia Grande), até encontrar o ponto 2; deste ponto deflete à direita e segue 18,77 metros em curva na confluência da Avenida Álvaro dos Santos (denominada através do Decreto 4811/2010 - antigo boulevard 4º trecho objeto da matrícula nº 55.603 do CRI de Praia Grande) com a Avenida Presidente Kennedy, até encontrar o ponto 3;\ndeste ponto segue 28,30 metros em reta confrontando com a Avenida Presidente Kennedy, até encontrar o ponto 4, deste ponto deflete a direita e segue 43,71 metros em curva confrontando com o remanescente da Área, até encontrar o ponto 5, deste ponto segue 30,07 metros em reta confrontando com o remanescente da Área, até encontrar o ponto 6, deste ponto deflete a direita e segue 7,99 metros em curva confrontando com a Rua 17, até encontrar o ponto 1 início desta descrição, encerrando uma área de 751,44 m². (NR) Área \"E\" - Parte da Área objeto da Matrícula nº 55.606 do CRI de Praia Grande; Inicia-se no ponto 1, localizado na Área objeto da Matrícula nº 55.606 do CRI de Praia Grande, distante 1,95 metros do Ponto de Intersecção (PI) formado pela confluência da Rua 15 com a Avenida Álvaro dos Santos (denominada através do Decreto 4811/2010 - antigo boulevard 3º trecho objeto da matrícula nº 55.602 do CRI de Praia Grande); deste ponto segue 53,54 metros em reta confrontando com a Avenida Álvaro dos Santos (denominada através do Decreto 4811/2010 - antigo boulevard 3º trecho objeto da matrícula nº 55.602 do CRI de Praia Grande) até encontrar o ponto 2; deste ponto deflete à direita e segue 2,80 metros em curva confrontando com a Rua 17 até encontrar o ponto 3; deste ponto deflete a direita e segue 5,10 metros em reta confrontando com a Rua 17 até encontrar o ponto 4; deste ponto deflete a direita e segue 54,51 metros em reta confrontando com o remanescente da Área, até encontrar o ponto 5; deste ponto deflete à direita e segue 7,99 metros em curva confrontando com a Rua 15, até encontrar o ponto 1 início desta descrição, encerrando uma área de 388,00 m². (NR) Área \"F\"- Parte da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande; Inicia-se no ponto A, localizado na Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, distante 5,25 metros do Ponto de Intersecção (PI) formado pela confluência da Avenida 1º de Janeiro com a Rua 13;\ndeste ponto segue 36,77 metros em reta confrontando com a Avenida 1º de Janeiro até encontrar o ponto B; deste ponto deflete à direita e segue 18,77 metros em curva na confluência da Avenida 1º de Janeiro com a Avenida Presidente Castelo Branco, até encontrar o ponto C; deste ponto segue 9,20 metros em reta confrontando com a Avenida Presidente Castelo Branco até encontrar o ponto D; deste ponto deflete à direita e segue 39,88 metros em reta confrontando com o remanescente da Área, designado atualmente com Área \"I\", até encontrar o ponto E; deste ponto deflete à direita e segue 16,90 metros em curva confrontando com o remanescente da Área, designado atualmente com Área \"I\", até encontrar o ponto F; deste ponto deflete a direita e segue 7,74 metros em reta confrontando com a Rua 13, até encontrar o ponto G; deste ponto deflete a direita e segue 9,50 metros em curva na confluência da Rua 13 com a Avenida 1º de Janeiro, até encontrar o ponto A início desta descrição, encerrando uma área de 1.113,16 m². (NR) Área G\" - Parte da Área objeto da Matrícula nº 55.605 do CRI de Praia Grande; Inicia-se no ponto matrícula nº 55.601 do CRI de Praia Grande); deste ponto segue 53,54 metros em reta confrontando com a Avenida Álvaro dos Santos (denominada através do Decreto 4811/2010 - antigo boulevard 2º trecho objeto da matrícula nº 55.601 do CRI de Praia Grande) até encontrar o ponto 2; deste ponto deflete à direita e segue 2,80 metros em curva confrontando com a Rua 15 até encontrar o ponto 3; deste ponto deflete a direita e segue 5,10 metros em reta confrontando com a Rua 15 até encontrar o ponto 4; deste ponto deflete a direita e segue 54,51 metros em reta confrontando com o remanescente da Área, até encontrar o ponto 5; deste ponto deflete à direita e segue 7,99 metros em curva confrontando com a Rua 13 até encontrar o ponto 1 início desta descrição; encerrando uma área de 388,00 m². (NR) Área \"H\"- Parte da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande; Inicia-se no ponto A, localizado na Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, distante 56,45 metros do Ponto de Intersecção (PI) formado pela confluência da Avenida Presidente Castelo Branco com a Avenida Álvaro dos Santos (denominada através do Decreto 4811/2010 - antigo boulevard 1º trecho objeto da matrícula nº 55.600 do CRI de Praia Grande); deste ponto segue 61,48 metros em reta confrontando com a Avenida Presidente Castelo Branco até encontrar o ponto B; deste ponto deflete à esquerda e segue 11,74 metros em curva confrontando com parte da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, designado atualmente como Área \"I\" até encontrar o ponto C; deste ponto segue 16,71 metros em reta confrontando com parte da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, designado atualmente como Área \"I\" até encontrar o ponto D; deste ponto deflete à esquerda e segue 4,72 metros em curva confrontando com parte da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, designado atualmente como Área \"I\" até encontrar o ponto E; deste ponto segue 54,90 metros em reta confrontando com parte da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, designado atualmente como Área \"I\" até encontrar o ponto A, início desta descrição, encerrando uma área de 926,77 m². (NR) Área \"I\" - Parte da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande; Inicia-se no ponto do Ponto de Intersecção (PI) formado pela confluência da Avenida Álvaro dos Santos (denominada através do Decreto 4811/2010 - antigo boulevard 1º trecho objeto da matrícula nº 55.600 do CRI de Praia Grande) com a Rua 13; deste ponto segue 50,25 metros em reta confrontando com a Avenida Álvaro dos Santos (denominada através do Decreto 4811/2010 - antigo boulevard 1º trecho objeto da matrícula nº 55.600 do CRI de Praia Grande) até encontrar o ponto 2; deste ponto deflete à esquerda e segue 9,50 metros em curva na confluência da Avenida Álvaro dos Santos (denominada através do Decreto 4811/2010 - antigo boulevard 1º trecho objeto da matrícula nº 55.600 do CRI de Praia Grande) com a Avenida Presidente Castelo Branco até encontrar o ponto 3; deste ponto segue 51,22 metros em reta confrontando com a Avenida Presidente Castelo Branco até encontrar o ponto 4; deste ponto deflete a esquerda e segue 54,90 metros em reta confrontando com o remanescente da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, designado atualmente como Área \"H\" até encontrar o ponto 5; deste ponto deflete a direita e segue 4,72 metros em curva confrontando com o remanescente da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, designado atualmente como Área \"H\", até encontrar o ponto 6; deste ponto segue 16,71 metros em reta confrontando com o remanescente da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, designado atualmente como Área \"H\" até encontrar o ponto 7; deste ponto da Matrícula nº 55.604 do CRI de Praia Grande designado atualmente como Área \"H\" até encontrar o ponto 8; deste ponto deflete a esquerda e segue 17,42 metros em reta confrontando com a Avenida Presidente Castelo Branco, até encontrar o ponto 9; deste ponto deflete a esquerda e segue 39,88 metros em reta confrontando com o remanescente da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande designado atualmente como Área \"F\" encontrar o ponto 10; deste ponto da Matrícula nº 55.604 do CRI de Praia Grande designado atualmente como Área \"F\" até encontrar o ponto 11; deste ponto deflete à esquerda e segue 30,83 metros em reta confrontando com a Rua 13, até encontrar o ponto 12; deste ponto deflete a esquerda e segue 56,45 metros em reta confrontando com o remanescente da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, até encontrar o ponto 13; deste ponto deflete a direita e segue 58,90 metros em curva confrontando com o remanescente da Área objeto da Matrícula nº 55.604 do CRI de Praia Grande, até encontrar o ponto 14; deste ponto segue 15,71 metros em reta até encontrar o ponto 15; deste ponto deflete a esquerda e segue 5,10 metros em reta confrontando com a Rua 13, até encontrar o ponto 16;\ndeste ponto deflete a esquerda e segue 2,80 metros em curva confrontando com a Rua 13, até encontrar o ponto 1 início desta descrição; encerrando uma área de 3.695,35 m². (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio São Francisco de Assis, Prefeitura da Estância Balneária de Praia Grande, aos 12 de dezembro de 2019, ano quadragésimo terceiro da Emancipação.\nALBERTO PEREIRA MOURÃO PREFEITO Maura Lígia Costa Russo Secretaria Municipal de Governo Registrado e publicado na Secretaria de Administração, aos 12 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.973, de 12 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
