@@ -1,0 +1,17 @@
+{
+ "folder": "brazil-praia-grande-city-law",
+ "host": "sapl.praiagrande.sp.leg.br",
+ "city": "Praia Grande",
+ "uf": "SP",
+ "code": "BR-SP-PRAIA-GRANDE",
+ "slug": "brazil-praia-grande-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "praiagrande.sp.leg.br",
+ "norma": 4,
+ "ta": 7,
+ "lom_date": "1990-04-06",
+ "lom_year": 1990,
+ "lom_label": "Lei Orgânica do Município de Praia Grande, de 6 de abril de 1990",
+ "lom_title": "Lei Orgânica do Município de Praia Grande",
+ "laws": true
+}
