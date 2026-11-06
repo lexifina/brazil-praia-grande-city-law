@@ -1,0 +1,701 @@
+{
+ "country": {
+  "code": "BR-SP-PRAIA-GRANDE",
+  "name": "Praia Grande",
+  "slug": "brazil-praia-grande-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Praia Grande (SAPL)",
+   "email": "sapl@praiagrande.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Praia Grande, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.praiagrande.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Praia Grande, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Praia Grande, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.praiagrande.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-1979-00353": {
+   "label": "Lei nº 353, de 21 de dezembro de 1979",
+   "title": "Dispõe sobre a majoração de vencimentos dos funcionários da Câmara Municipal de Praia Grande e da outras Providências.",
+   "kind": "law",
+   "enacted": "1979-12-21",
+   "published": "1979-12-21",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/916",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00239": {
+   "label": "Lei nº 239, de 23 de dezembro de 1975",
+   "title": "Dispõe sobre majoração de vencimentos dos Servidores da Câmara Municipal, e dá outras providências.",
+   "kind": "law",
+   "enacted": "1975-12-23",
+   "published": "1975-12-23",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/912",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00220": {
+   "label": "Lei nº 220, de 22 de agosto de 1975",
+   "title": "Dispõe sobre criação e extinção de cargos e funções no Quadro do Ensino Municipal, e dá outras providências",
+   "kind": "law",
+   "enacted": "1975-08-22",
+   "published": "1975-08-22",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/946",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00213": {
+   "label": "Lei nº 213, de 14 de janeiro de 1975",
+   "title": "Dispõe sobre majoração de vencimentos dos Servidores da Câmara, e da outras providências",
+   "kind": "law",
+   "enacted": "1975-01-14",
+   "published": "1975-01-14",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/911",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00190": {
+   "label": "Lei nº 190, de 30 de maio de 1974",
+   "title": "Altera dispositivo do Decreto Lei Nº 91, de 12 - de dezembro de 1968, e dá outras providências",
+   "kind": "law",
+   "enacted": "1974-05-30",
+   "published": "1974-05-30",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/944",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00180": {
+   "label": "Lei nº 180, de 29 de abril de 1974",
+   "title": "Dispõe sobre aumento de vencimentos dos Servidores da Secretaria da Câmara Municipal, e dá outras providências",
+   "kind": "law",
+   "enacted": "1974-04-29",
+   "published": "1974-04-29",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/910",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1973-00151": {
+   "label": "Lei nº 151, de 29 de junho de 1973",
+   "title": "Dispõe sobre aumento de vencimentos dos Funcionários da Secretaria da Câmara Municipal de Praia Grande, e dá outras providências.",
+   "kind": "law",
+   "enacted": "1973-06-29",
+   "published": "1973-06-29",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/909",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1973-00146": {
+   "label": "Lei nº 146, de 30 de maio de 1973",
+   "title": "Dispõe sobre a organização dos serviços administrativos e dá outras providências",
+   "kind": "law",
+   "enacted": "1973-05-30",
+   "published": "1973-05-30",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/889",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1973-00129": {
+   "label": "Lei nº 129, de 21 de fevereiro de 1973",
+   "title": "Dispõe sobre a Criação e Extinção de Corpos e Funções e Altera a Forma de Provimento, dando outras providências",
+   "kind": "law",
+   "enacted": "1973-02-21",
+   "published": "1973-02-21",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/943",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1973-00125": {
+   "label": "Lei nº 125, de 8 de janeiro de 1973",
+   "title": "Cria e extingue cargos e funções gratificadas e dá outras providências",
+   "kind": "law",
+   "enacted": "1973-01-08",
+   "published": "1973-01-08",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/888",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1979-00353",
+   "short": "Lei 353/1979",
+   "title": "Lei nº 353, de 21 de dezembro de 1979",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/916",
+   "first_law": "lei-1979-00353",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1979/916/lei_0353-1979.pdf",
+     "sha256": "ed6189b1640e23d3336d2c25c465914836c7f6a3598b3fcd190bcecfbc64b987",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 353, de 21 de dezembro de 1979 Dispõe sobre a majoração de vencimentos dos funcionários da Câmara Municipal de Praia Grande e da outras Providências.\nDORIVALDO LORIA JUNIOR, Prefeito do Município de Praia Grande - Estância Balneária -, usando das atribuiçoes que me sao conferidas por Lei, Faço saber que a Câmara Municipal em sua Trigésima Nona Sessão Ordinária, realizada no dia 28 de novembro de 1979, aprovou e eu sanciono e promulgo a seguinte Lei,\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nFicam majorados em 60% (sessenta por cento), a partir de 1º de janeiro de 1980, os valores atribuidos aos padrões de vencimentos - dos cargos efetivos, contratados e em comissão constantes da legislação em vigor, dos funcionários da Câmara Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nAs despesas decorrentes da presente Lei correrão por conta das verbas próprias do orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nEsta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio São Francisco de Assis, Prefeitura da Estância Balneária de Praia Grande, aos 21 de dezembro de 1979, ano vigésimo quinto da Emancipação.\nDORIVALDO LORIA JUNIOR Prefeito CARLOS GONÇALVES DUARTE Diretor Geral dos Negócios Jurídicos e Internos Publicada e Registrada na Diretoria Geral de Negócios Administrativos, aos 21 de dezembro de 1979.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 353, de 21 de dezembro de 1979; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00239",
+   "short": "Lei 239/1975",
+   "title": "Lei nº 239, de 23 de dezembro de 1975",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/912",
+   "first_law": "lei-1975-00239",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-23",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1975/912/lei_0239-1975.pdf",
+     "sha256": "225afac2aa90b77e5faee813112ddf4d4b899d5fc3c5e9b530e4b72382238673",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 239, de 23 de dezembro de 1975 Dispõe sobre majoração de vencimentos dos Servidores da Câmara Municipal, e dá outras providências.\nEu, LEOPOLDO ESTÁCIO VANDERLINDE, Prefeito do Município de Praia Grande, usando das atribuições que me são conferidas por Lei, Faço saber que a Câmara Municipal, em sua Quarta Sessão Extraordinária, realizada no dia 09 de dezembro de 1975, aprovou e eu sanciono e promulgo a seguinte Lei,\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nFica a Mesa Diretora autorizada a revalorizar em 30% (trinta por cento), os padrões de vencimentos dos cargos de provimentos efetivos, das funções gratificadas e verbas de representação, constantes da legislação em vigor, bem como os servidores contratados po tempo indenterminado;\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nO reajustamento de que trata o artigo 1º desta Lei, vigorará a partir de 1º de janeiro de 1976;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nNos cálculos decorrentes da aplicação desta Lei, serão despresadas as frações de cruzeiros;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nVETADO - Conforme Ofício 1135/75\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º.\nAs despesas decorrentes com a execução da presente lei correrão por conta da verba próprias do orçamento vigente, suplementadas se necessário;\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura do Município de Praia Grande, aos 23 de dezembro de 1975, ano nono da Emancipação.\nLEOPOLDO ESTÁCIO VANDERLINDE Prefeito Waldir Cipriani Diretor Geral de Negócios Jurídicos e Internos Registrado e publicado na Diretoria Geral de Negócios Jurídicos e Administrativos, aos 23 de dezembro de 1975.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 239, de 23 de dezembro de 1975; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00220",
+   "short": "Lei 220/1975",
+   "title": "Lei nº 220, de 22 de agosto de 1975",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/946",
+   "first_law": "lei-1975-00220",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-08-22",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1975/946/lei_0220-1975.pdf",
+     "sha256": "6a1dc56da6984b7add33bd18adf6e8c21b5b1dd4a043fdd72d69ed3841397f46",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 220, de 22 de agosto de 1975 Dispõe sobre criação e extinção de cargos e funções no Quadro do Ensino Municipal, e dá outras providências Eu, LEOPOLDO ESTASIO VANDERLINDE, Prefeito do Município de Praia Grande, usando das atribuições que me são conferidas por Lei, Faço saber que a Câmara Municipal, em sua Vigésima Primeira Sessão Ordinária, realizada no dia 01 de agosto de 1975, aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nO Quadro Geral do Ensino dos Cargos de funcionalismo público do ensino municipal fica assim organizado:\na) TABELA I - Ensino: Cargos de Provimento em Comissão do - Ensino Municipal;\nb) TABELA II - Ensino: Cargos Efetivos de provimento Orginário do Ensino Municipal;\nc) TABELA - III - Ensino: Funções Gratificadas do Ensino Municipal;\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nOs cargos e funções não previstos e especificados nas tabelas anexas, a presente Lei, ficam automaticamente extintos, excetos os que, porventura se encontrem com titulares, que serão extintos a medida de sua vacancia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nAos \"Professores-Primários\" designados para ministrarem aulas no MOBRAL - Movimento Brasileiro de Alfabetização, do Município, serão asseguradas todas - as vantagens de seu cargo, e mais uma gratificação mensal de 5% (cinco por cento), sobre seus vencimentos, desde que, não haja ocorrido mais de 1 (um) falta por mes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nFica o Poder Executivo autorizado a proceder a Concurso Público de provas e títulos para ingresso no Serviço Público Municipal, e com destinação especifica de preenchimento das vagas constantes na Tabela II - Ensino, anexa G presente Lei; e a Tabela II, da Lei 129, de 21 de fevereiro de I 973.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º.\nAs reclassificação de cargos originários da presente Lei, serão realizadas em 1º de janeiro de 1976, automaticamente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º.\nAs despesas decorrentes com a execução da presente Lei correrão por conta das verbas próprias do orçamento vigente, suplementadas, se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º.\nEsta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura do Município de Praia Grande, aos 22 de agosto de 1975, ano nono da Emancipação.\nLEOPOLDO ESTÁSIO VANDERLINDE Prefeito Jodir Seabra da Silva Diretor Geral de Negócios Jurídicos e Internos Registrado e publicado na Diretoria Geral de Negócios Jurídicos e Administrativos, aos 22 de agosto de 1975.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 220, de 22 de agosto de 1975; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00213",
+   "short": "Lei 213/1975",
+   "title": "Lei nº 213, de 14 de janeiro de 1975",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/911",
+   "first_law": "lei-1975-00213",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-01-14",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1975/911/lei_0213-1975.pdf",
+     "sha256": "1790d238e978ecf1c2b9109f5c07048cb7201982008dd65d6fbaf7149ba32ecd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 213, de 14 de janeiro de 1975 Dispõe sobre majoração de vencimentos dos Servidores da Câmara, e da outras providências Eu, JOSÉ CARLOS GATTO, Presidente da Câmara Municipal de Praia Grande, Faço Saber que o Egrégio Plenário desta Câmara Municipal, na sua Quadragésima Sessao Ordinária do Segundo Ano Legislativo da Segunda Legislatura, realizada no dia 19 do mês de dezembro do ano de 1974, aprovou em segunda discussão, e eu, usando das atribuições que me são conferidas pela Parágrafo 5º, do Artigo 30, do Decreto-Lei Complementar Estadual nº 9, de 31 de dezembro de 1969, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nFica a Mesa Diretora autorizada a revalorizar em 30% (trinta por cento), os padrões de vencimentos dos cargos de provimento efetivo, das funções gratificadas e verbas de representação, constante de legislação em vigor, bem como os servidores contratados por tempo indeterminado;\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nO reajustamento de que trata o Artigo 1º desta Lei vigorará a partir de 1° de fevereiro de 1975, devendo ser pago a título de antecipação, as importâncias correspondentes ao percentual de 10% (dez por cento), a partir de 12 de dezembro;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nNos cálculos decorrentes da eplicação desta Lei, serão desprezadas as frações de cruzeiros;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nO percentual constante no Artigo 8º, da Lei Nº 180, de 29 de abril de 1974, fica elevado para 85% (oitenta e cinco por cento); vigindo a partir de 1º de janeiro de 1975;\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º.\nO Cargo de \"Zelador\" - Padrão \"G\", constante da Tabela I, da Lei Nº 126, de 10 de janeiro de 1973, passa a se denominar \"Administrador\" - Padrão \"G\", e sua jornada de trabalho será de 33 horas semanais;\nParágrafo único O Cargo de \"Servente\" - Padrão \"B\", constante da Tabela I, da Lei Nº 126, de 10 de janeiro de 1973, passa a se denominar \"Faxineira\" - Padrão \"B\", e sua jornada de trabalho será de 33 hoas semanais;\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º.\nO valor mensal do salário família passa a ser de Cr$ 39,00 (trinta e nove cruzeiros), a partir de 1º de fevereiro de 1975;\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º.\nAs despesas decorrentes com a execução da presente Lei correrão por conta das verbas proprias do orçamento vigente, suplementadas, se necessário;\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º.\nEsta Lei entrara em vigor na data de sua publicação, revogadas as disposiçães em contrário.\nCâmara Municipal de Praia Grande, em 14 de janeiro de 1975.\nJosé Carlos Gatto Presidente\nArt. 8º.\nAo funcionário ou servidor, que for enquadrado no regime Especial de Trabalho, será assegurado uma gratificação mensal equivalente a 85% (oitenta e cinco por cento), dos valores de seus respectivos vencimentos.\nSecretaria da Câmara Municipal de Praia Grande, em, 14 de janeiro de 1975.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 213, de 14 de janeiro de 1975; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00190",
+   "short": "Lei 190/1974",
+   "title": "Lei nº 190, de 30 de maio de 1974",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/944",
+   "first_law": "lei-1974-00190",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-05-30",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1974/944/lei_0190-1974.pdf",
+     "sha256": "c96722b243d6ab7866bab04c09a1bf6e81c523aef1900dc601b54ca560bad846",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 190, de 30 de maio de 1974 Altera dispositivo do Decreto Lei Nº 91, de 12 - de dezembro de 1968, e dá outras providências Eu, LEOPOLDO ESTASIO VANDERLINDE, Prefeito do Município de Praia Grande, usando das atribuições que me são conferidas por Lei, Faço saber que a Câmara Municipal, em sua Décima Quinta Sessão Ordinária, realizada no dia 22 de maio de 1974, aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nO Decreto Lei Nº 91, de 12 de dezembro de 1968, \"Estatuto dos Servidores do Município de Praia Grande\", passa a vigir com as seguintes alterações:\n\"Artigo 19 - Haverá substituição no impedimento legal ou eventual, do ocupante de cargo de provimento efetivo ou de comissão, ou de cargo, ou função de chefia, ou direção, e, ainda, em caso de vacancia\".\n\"Artigo 20 - Pargrafo 1º - O substituto exercera o cargo, ou função, enquanto durar o impedimento do respectivo ocupante, ou em caso de vacancia, ate o seu preenchimento definitivo\".\n\"Artigo 81 -\nVI - O servidor designado para integrar Comissão Especial de Serviços Relevantes, de Alto Nível, ou intermunicipal, fica assegurado uma gratificação mensal equivalente a uma terça parte de seus respectivos vencimentos, a critério do Senhor Prefeito.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nFica incorporada aos vencimentos para todos os efeitos, a gratificação mensal prevista no artigo 6º, da Lei Municipal Nº 125, de 08 de janeiro de 1973, e revogada a vedação ali contida.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nFica o Poder Executivo autorizado a proceder por Decreto, a reformulação do Quadro Extranumerário mensalista e diarista, em sua forma administrativa e estrutural.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nAs despesas decorrentes da execução da presente Lei correrão por conta das verbas próprias do orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º.\nEsta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura do Município de Praia Grande, aos 30 de maio de 1974, ano Oitavo da Emancipação.\nLEOPOLDO ESTÁSIO VANDERLINDE Prefeito\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º.\nAos funcionários efetivos e aos contratados, titulares de cargos ou funções para cujo provimento seja exigido diploma de nível universitário, será concedida gratificação mensal equivalente a terça parte do valor do padrão de vencimentos em que estiverem classificados, sendo-lhes vedado o recebimento de qualquer outra gratificação ou ajuda de custa não prevista em lei, inclusive a do artigo 25 do Decreto nº 16 de 09 de agôsto de 1972.\nJodir Seabra da SIlva Diretor Geral de Negócios Jurídicos e Internos Registrado e publicado na Diretoria Geral de Negócios Jurídicos e Administrativos, aos 30 de maio de 1974.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 190, de 30 de maio de 1974; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00180",
+   "short": "Lei 180/1974",
+   "title": "Lei nº 180, de 29 de abril de 1974",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/910",
+   "first_law": "lei-1974-00180",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-04-29",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1974/910/lei_0180-1974.pdf",
+     "sha256": "79361ad4a56e9f149722359955852c6c9f2abfec3b18121d59a9bb2fad939c22",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 180, de 29 de abril de 1974 Dispõe sobre aumento de vencimentos dos Servidores da Secretaria da Câmara Municipal, e dá outras providências Eu, LEOPOLDO ESTÁSIO VANDERLINDE, Prefeito do Município de Praia Grande, usando das atribuições que das atribuições que me são conferidas por Lei, Faço saber que a Câmara Municipal de Praia Grande em sua décima Sessão Ordinária, realizada em 17 de abril de 1974, aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nFica o Legislativo Municipal de Praia Grande autorizado a majorar, a partir de 12 de fevereiro de 1974, em 15% (quinze por cento), os valores atribuidos aos padrões de vencimentos dos cargos constantes do quadro de Funcionários da Secretaria da Câmara Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nO valor da função gratificada fixada pelo Artigo 3º, da Resolução - Nº 14, de 08 de outubro de 1969, fica igualmente majorado em 15% (quinze por cento), a partir de 1º de fevereiro de 1974.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nAos Servidores que prestarem serviços às Sessões noturnas da Câmara Municipal, fica assegurado uma gratificação mensal equivalente à 5% (cinco por cento), do valor de seus respectivo vencimento, desde que, não registre nenhuma falta, no decorrer do mês.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nAplicam-se aos Servidores da Secretaria da Câmara Municipal as disposições contidas no Decreto-Lei Municipal Nº 91, de 12 de dezembro de 1968 (Estatutos dos Servidores do Município de Praia Grande).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º.\nOs benefícios previstos no Artigo 6º, da Lei Municipal Nº 146, de 30 de maio de 1973, ficam incorporados aos respectivos vencimentos, para todos os efeitos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º.\nFica instituido o Regime Especial de Trabalho, aos Servidores da Câmara Municipal, que corresponderá ao acrescimo de horário normal, em mais 10 (deis) horas semanais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º.\nO enquadramento do funcionário ou servidor, no Regime Especial de Trabalho, será feito o requerimento do interessado, e sua concessão será de exclusivo critério da Presidência da Câmara.\nParágrafo único O desenquadramento do funcionário, ou servidor, do Regime de que trata este Artigo, poderá ser determinado ex-oficio pela Presidência da Câmara.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º.\nAo funcionário ou servidor, que for enquadrado no regime Especial de Trabalho, será assegurado uma gratificação mensal equivalente a 50% (cincoenta por cento), dos valores de seus respectivos vencimentos.\n§ 1º Fica vedado a convocação de funcionários ou servidores que estejam enquadrados no Regime Especial de Trabalho, para prestação de serviços extraordinários sob regime de \"horas-extras\".\n§ 2º Fica vedado o enquadranento de funcionários ou servidores, ocupantes de cargo ou função de nível universitário, no Regime de que trata este Artigo.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º.\nAs despesas decorrentes da execução da presente Lei correrão por conta das verbas próprias do orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10.\nEsta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura do Município de Praia Grande, aos 29 de abril de 1974, ano sexto da Emancipação.\nLEOPOLDO ESTÁSIO VANDERLINDE Prefeito Jodir Seabra da Silva Diretor Geral de Negócios Jurídicos e Internos Registrado e publicado na Diretoria Geral de Negócios Jurídicos e Administrativos, aos 29 de abril de 1974.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 180, de 29 de abril de 1974; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1973-00151",
+   "short": "Lei 151/1973",
+   "title": "Lei nº 151, de 29 de junho de 1973",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/909",
+   "first_law": "lei-1973-00151",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1973-06-29",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1973/909/lei_0151-1973.pdf",
+     "sha256": "5619453fbfb3d260246d08bc3c7312acaef5b315547477f4edc4c28600f3d6d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 151, de 29 de junho de 1973 Dispõe sobre aumento de vencimentos dos Funcionários da Secretaria da Câmara Municipal de Praia Grande, e dá outras providências.\nLEOPOLDO ESTÁSIO VANDERLINDE, Prefeito do Município de Praia Grande, usando das atribuições que me são conferidas por Lei, Faço saber que a Câmara Municipal de Praia Grande em sua Vigésima Segunda Sessão Ordinária, realizada em 27 de junho de 1973, aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nFica o Legislativo Municipal de Praia Grande, autorizado a majorar, a partir de 1º de maio de 1973, em 10% (deis por cento), os valores atribuidos aos padrões de vencimentos dos cargos constantes do Quadro de Funcionários da Secretaria da Câmara.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nO valor da função gratificada, fixando pelo Artigo 5º da Resolução número 14, de 08 de outubro de 1969, fica igualmente majorada em 10% (dez por cento) a partir da mesma data de 1º de maio de 1973.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nAs despesas decorrentes da Execução da presente Lei, correrão por conta de verbas próprias do Orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nEsta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura do Município de Praia Grande, aos 29 de junho de 1973, ano sétimo da Emancipação.\nLEOPOLDO ESTÁSIO VANDERLINDE Prefeito JODIR SEABRA DA SILVA Diretor Geral de Negócios Jurídicos e Internos Registrado e publicado na Diretoria Geral de Negócios Jurídicos e Administrativos, aos 29 de junho de 1973.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 151, de 29 de junho de 1973; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1973-00146",
+   "short": "Lei 146/1973",
+   "title": "Lei nº 146, de 30 de maio de 1973",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/889",
+   "first_law": "lei-1973-00146",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1973-05-30",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1973/889/lei_0146-1973.pdf",
+     "sha256": "2bad066e47ad19bd1cb31877ac09b6485942b941d3ae895261272ef8e023e68e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 146, de 30 de maio de 1973 Dispõe sobre a organização dos serviços administrativos e dá outras providências LEOPOLDO ESTÁCIO VANDERLINDE, Prefeito do Município de Praia Grande, usando das atribuições que lhe são conferidas por Lei, Faz saber que a Câmara Municipal, em sua Decima Sétima Sessão Ordinária, realizada em 23 de maio de 1973, aprovou e eu promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nA Organização Administrativa da Câmara Municipal divide-se em:\na) Gabinete da Presidência;\nb) Diretoria Geral\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nAo Gabinete da Presidência cumpre a execução do expediente administrativo da Mesa Diretora, ao qual ficam subordinadas 1 (um) Secretário Executivo, 1(um) escriturário e 1 (um) motoristàa; cabe a Chefia do Gabinete ao primeiro enumerado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nA Diretoria Geral da Câmara Municipal compete à execução de todos os serviços administrativos o qual ficam subordinados todos os funcionários pertencentes ao \"Quadro Único\", salvo o disposto no artigo 2º desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nA competência e as tribuições ficam assim definidas:\nI - Diretor Geral:\na) Supervisão de todos os serviços de competência da Diretoria Geral;\nb) Expedição de Certidão dos atos, contratos e decisões da Câmara Municipal;\nc) Aplicação de Penalidades à funcionários, até ao máximo de 90 (noventa) dias, sem prejuizo de recursos à Presidência e ao Plenário.\nII - Assessor Jurídico:\na) Propor ou contestar ação, recorrer e acompanhar até final Instância, em que haja interesse direto ou indireto da Câmara Muicipal, e minutar informações em Mandato de Segurança, desde que autorizado pelo Presidente mediante instrumento de procuração;\nb) Emitir parecer de carater técnico-jurídico em todos os processos oriundos do Executivo, da Mesa Diretora, ou do Plenário, e nos casos em que o Regimento Interno assim o exigir.\nIII - Encarregado de Serviços Legislativos:\na) Prestar a assistência legislativa à Mesa Diretora e ao Plenário, durante as sessões;\nb) Prestar a assistência legislativa às Comissões Técnicas, Bancadas Partidárias, e aos Vereadores;\nc) Organizar o Registro de Pesquizas de interesse coletivo, bem como realizá-las quando para isso incubido;\nd) Facilitar à imprensa escrita e falada a divulgação de ato ou fatos ocorridos em Plenário.\nIV - Encarregado dos Serviços de Contabilidade:\na) Execução de todos os serviços contabeis da Câmara Municipal, sem prejuizo dos serviços contratados;\nb) Fiscalização da Execução Orçamentária:\nV - Escriturários:\na) Serviços de Expediente;\nb) Serviços de Datilografia.\nVI - Zelador:\na) Recebimento, distribuição e expedição de correspondências de interesse da Câmara Municipal ou dos Vereadores;\nb) Fiscalizar e controlar o ingresso de qualquer pessoa, nas dependências da Câmara Municipal, ou nas Galerias, proibindo o ingresso daqueles que não estiverem decentemente trajados;\nc) Prestar, com urbanidade, as informações de interesse do público, bem como, receber, encaminhar e acompanhar as visitas oficiais;\nd) Providenciar água e serviço de café aos Vereadores, acompanhantes e visitantes oficiais.\nParágrafo único Nos impedimentos eventuais do Diretor-Geral, este será substituido pelo \"Assessor Jurídico\" - Padrão L\", sem prejuizo de suas funções. As demais substituições, no que couber, será de livre designação do Diretor Geral, exceto o disposto no artigo 2º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º.\nDe acordo com as conveniências dos serviços, o Diretor-Geral poderá determinar outras atribuições, desde que compatíveis com o cargo que o funcionário ocupa, e sempre através de Portaria, sem prejuizo das atribuições e competência especificada nesta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º.\nPara se atender a paridade determinada no artigo 98, da Emenda Constitucional Nº 1, de 17 de outubro de 1969, estende-se aos funcionários de nível universitário da Câmara Municipal, os benefícios do artigo 6º, da Lei Municipal nº 125/73, e do artigo 4º, do Decreto-Lei Municipal nº 62/68, no que couber.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º.\nAs despecas decorrentes desta Lei correrão por conta das verbas próprias do orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º.\nEsta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura do Município de Praia Grande, aos 30 de maio de 1973, Ano Sétimo da Emancipação.\nLEOPOLDO ESTÁSIO VANDERLINDE PREFEITO JODIR SEABRA DA SILVA Diretor Geral de Negócios Jurídicos e Internos Publicado e registrado na Diretoria Geral de Negócios Administrativos aos 30 de maio de 1973.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 146, de 30 de maio de 1973; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1973-00129",
+   "short": "Lei 129/1973",
+   "title": "Lei nº 129, de 21 de fevereiro de 1973",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/943",
+   "first_law": "lei-1973-00129",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1973-02-21",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1973/943/lei_0129-1973.pdf",
+     "sha256": "1e9d7308ae6a2462845f42e11d169040cf4ea5a28d59da6092860f8dda699a13",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 129, de 21 de fevereiro de 1973 Dispõe sobre a Criação e Extinção de Corpos e Funções e Altera a Forma de Provimento, dando outras providências Eu, LEOPOLDO ESTASIO VANDERLINDE, Prefeito do Município de Praia Grande, usando das atribuições que me são conferidas por Lei, Faço saber que a Câmara Municipal, em sua Terceira Sessão Extraordinária, realizada no dia 20 de fevereiro de 1973, aprovou e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nO Quadro Geral dos cargos do funcionalismo público municipal, fica assim organizado:\na) Tabela Iª - Cargo de Chefia de Provimento em Comissão;\nb) Tabela IIª - Cargos Efetivos de Provimento Oiginário;\nc) Tabela IIIª - Cargos Efetivos de Provimento Derivado;\nd) Tabela IVª - Fuções Gratificadas;\ne) Tabela Vª - Cargos Isolados de Provimento em Comissão do Ensino, e\nf) Tabela VIª - Cargos Efetivos de Provimento Oigináio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nOs cargos e funções não previstos e especificados nas Tabelas anexas a pesente Lei, ficam automaticamente extintas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nAs despesas decorrentes com a execução da pesete Lei correrão por conta das verbas próprias do orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nEsta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura do Município de Praia Grande, aos 21 de fevereiro de 1973, ano sétimo da Emancipação.\nDORIVALDO LORIA JUNIOR Prefeito Registrado e publicado na Diretoria Geral de Negócios Jurídicos e Administrativos, aos 21 de fevereiro de 1973.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 129, de 21 de fevereiro de 1973; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1973-00125",
+   "short": "Lei 125/1973",
+   "title": "Lei nº 125, de 8 de janeiro de 1973",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/888",
+   "first_law": "lei-1973-00125",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1973-01-08",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1973/888/lei_0125-1973.pdf",
+     "sha256": "196ab4e23ca7c7e436de5d50544fd2b2ac1a027f383a0dec013b722082b252ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei Ordinária nº 125, de 08 de janeiro de 1973 Cria e extingue cargos e funções gratificadas e dá outras providências Eu, DORIVALDO LORIA JÚNIOR, Prefeito do Município de Praia Grande, usando das atribuições que me são conferidas por Lei, Faço saber que os termos do § 3º do artigo 26 do Decreto Lei Complementar número 09, de 31 de dezembro de 1969, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º.\nOs cargos e funções gratificadas constantes das tabelas anexas, ficam criados e passam a integrar as respectivas tabelas que acompanham a Lei n° 98, de 15 de abril de 1972.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nFicam extintos os seguintes cargos e funções gratificadas, criados pela Lei nº 98, de 15 de abril de 1972:\na) um cargo de AUXILIA TÉCNICO DA DIVISÃO DE SAÚDE, padrão \"L\", constante do ítem 6, \"a\", da Tabela Iª - cargo de chefia de provimento e comissão;\nb) um cargo de CONTADOR-PROGRAMADOR, padrão \"L\", constante do ítem 5 da Tabela IIª - cargos efetivos de provimento originário; e\nc) ENCARREGADO DE SERVIÇO - F.G.I 1 - Empenho da Receita; e 2 - Certidão Negativa e entrega de avisos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nO valôr das funçoes gratificadas classificadas coao F.G.I. será de Cr$ 40,00 (quarenta cruzeiros) mensais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º.\nPara o provimento das funções Gratificadas de \"Encarregado de Serviços\" previstas no ítem 8, alínea \"b\", \"d\", e \"j\" da Tabela IV anexa à Lei número 98, de 15 de abril de 1972, será exigido diploma de Técnico de Contabilidade e inscrição no Órgão Fiscalizador da respectiva categoria profissional.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º.\nAo servidor aposentado ou licenciado, por estar acorre tido de tuberculose, alienação mental, cardiopatia grave, cancer, paralizia que o impossibilite para atividade profissional ou em razão de moléstia infecto-contagiosa de natureza grave, será concedido auxílio pecuniário mensal na importância correspondente à diferença existente entre o valôr do padrão, referência ou nível salarial eal que estiver classificado e o do beneficio concedido pelo Instituto Nacional de Previdência Social - I.N.P.S.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º.\nAos funcionários efetivos e aos contratados, titulares de cargos ou funções para cujo provimento seja exigido diploma de nível universitário, será concedida gratificação mensal equivalente a terça parte do valor do padrão de vencimentos em que estiverem classificados, sendo-lhes vedado o recebimento de qualquer outra gratificação ou ajuda de custa não prevista em lei, inclusive a do artigo 25 do Decreto nº 16 de 09 de agôsto de 1972.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º.\nAs despesas decorentes da execução da presente lei, correrão por conta das verbas próprias, suplementadas, se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura do Município de Praia Grande, aos 08 de janeiro de 1973, Ano Sexto da Emancipação.\nDORIVALDO LORIA JUNIOR PREFEITO Registrado e publicado na Diretoria Geral dos Negócios Jurídicos e Administrativos, aos 08 de janeiro de 1973.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 125, de 8 de janeiro de 1973; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
