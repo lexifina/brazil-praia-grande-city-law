@@ -1,0 +1,110 @@
+{
+ "country": {
+  "code": "BR-SP-PRAIA-GRANDE",
+  "name": "Praia Grande",
+  "slug": "brazil-praia-grande-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Praia Grande (SAPL)",
+   "email": "sapl@praiagrande.sp.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Praia Grande, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.praiagrande.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Praia Grande, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Praia Grande, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.praiagrande.sp.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "1 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-1970-00026": {
+   "label": "Lei nº 26, de 2 de fevereiro de 1970",
+   "title": "Dispõe sabre a constituição e competência do Conselho Municipal de Turismo e dá outras providências",
+   "kind": "law",
+   "enacted": "1970-02-02",
+   "published": "1970-02-02",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/349",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1970-00026",
+   "short": "Lei 26/1970",
+   "title": "Lei nº 26, de 2 de fevereiro de 1970",
+   "url": "https://sapl.praiagrande.sp.leg.br/norma/349",
+   "first_law": "lei-1970-00026",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1970-02-02",
+     "source_url": "https://sapl.praiagrande.sp.leg.br/media/sapl/public/normajuridica/1970/349/lei_0026-1970.pdf",
+     "sha256": "917f96cb8b3c7ec74898157b998285d7e7ade0e9649dc15ebbc3bba9cfa2d1f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 26 De 2 de fevereiro de 1.970 \"Dispõe sabre a constituição e competência do Conselho Municipal de Turismo e dá outras providências\".\nEu, DORIVALCO LORIA JÚNIOR, Prefeito do Município de Praia Grande, usando das atribuições que me são conferidas por Lei, Faço saber que a Câmara Municipal, em sua 1º Sessão Ordinária, realizada em 21 de janeiro de 1.970, decretou e eu promulgo a seguinte Lei,\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ao Conselho Municipal de Turismo criado pelo artigo 2º,c,2 do Decreto-Lei nº 89, de 28 de novembro de 1.968, compete as atribuições relacionadas com o amparo, incremento, melhoria e ampliação da indústria turística local, bem como valorizar, equacionar e disciplinar o potencial turístico do Municí - pio, e ainda, planejando, dirigindo e controlando por meios próprios ou em convênio com entidades públicas ou privadas, certames oficiais e promoções de interesse turístico.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O Conselho Municipal de turismo compor -se-à de 7(sete) membros de livre escolha pelo Prefeito entre pessoas de reconhecidos conhecimentos e experiência em assuntos relacionados com o turismo, com mandato de 2 (dois) anos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O Conselho Municipal de Turismo será dirigido por uma Mesa-Diretora, constituída de um Presidente, um Tesoureiro e um Secretário todos de livre designação pelo Prefeito, entre os membros do Conselho.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As funções de membro do Conselho e de sua Mesa-Diretora, serão exercidas \"pro-honore\", considerados relevantes os serviços prestados.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - O Conselho baixará regimento interno no prazo de 60 (sessenta) dias, a contar da vigência desta lei, submetendo -o à aprovação do Prefeito.\n§ 1º - Caberá privativamente ao Presidente e ao Tesoureiro movimentarem, em conjunto, as dotações orçamentárias destinadas ao Conselho sob a fiscalização da Secretaria da Fazenda.\n§ 2º - As compras que foram autorizadas pela Mesa Diretora serão processadas pelo Setor de Almoxarifado e Compras da Secretaria de Negócios Jurídicos e Administrativos.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - As despesas decorrentes da execução da presente Lei, correrão por conta das verbas próprias do orçamento.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Esta Lei, entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura Municipal de Praia Grande, Aos 05 de fevereiro de 1970, Ano quarto da Emancipação.\nDORIVALDO LORIA JUNIOR Prefeito JENNER DE ANDRADE E SILVA Secretário de Negócios Jurídicos e Administrativos JEFERSON DE ANDRADE E SILVA Secretaria da Fazenda.\nANTONIO DOMINGOS DE CARVALHO Secretário de Obras. Registrada e Publicada na Secretaria de Negócios Jurídicos Registrado e publicado na Secretaria de Negócios Jurídicos e Administrativos, aos 2 de fevereiro de 1970.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 26, de 2 de fevereiro de 1970; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
