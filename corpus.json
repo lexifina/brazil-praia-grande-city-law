@@ -1,0 +1,21 @@
+{
+ "corpus": "br/sao-paulo/praia-grande/acts",
+ "path": "brazil/sao-paulo/praia-grande/acts",
+ "acts": 19,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Praia Grande (SAPL)",
+ "name": "Praia Grande",
+ "code": "BR-SP-PRAIA-GRANDE",
+ "language": "pt",
+ "coverage": "19 acts, 78 dated versions from 1970-02-02 to 2024-06-25",
+ "history": "in-force",
+ "history_from": "1970-02-02",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Praia Grande (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
